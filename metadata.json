@@ -1,0 +1,5 @@
+{
+  "name": "Air Quality Risk Visualizer",
+  "description": "An interactive tool that visualizes real-time air pollution levels, highlights health risks, and presents AQI data in an easy-to-understand format. Optimized for fast performance and search visibility.",
+  "requestFramePermissions": []
+}
